@@ -1,0 +1,129 @@
+[2025-11-16 15:26:54] Application started
+[2025-11-16 15:26:54] No image path provided. Opening file dialog for image selection...
+[2025-11-16 15:26:56] No image selected. Exiting without changes.
+[2025-11-16 15:26:56] Application exited
+[2025-11-16 15:46:34] Application started
+[2025-11-16 15:46:34] No image path provided. Opening file dialog for image selection...
+[2025-11-16 15:46:38] No image selected. Exiting without changes.
+[2025-11-16 15:46:38] Application exited
+[2025-11-16 15:50:37] Application started
+[2025-11-16 15:50:37] Auto-selected newest image: Gemini_Generated_Image_tyjo3wtyjo3wtyjo.png
+[2025-11-16 15:50:37] Connected to existing AutoCAD instance
+[2025-11-16 15:50:37] Active document: Drawing1.dwg
+[2025-11-16 15:50:37] Processing image: C:\Users\notre\Downloads\Gemini_Generated_Image_tyjo3wtyjo3wtyjo.png
+[2025-11-16 15:50:37] Processing image: C:\Users\notre\Downloads\Gemini_Generated_Image_tyjo3wtyjo3wtyjo.png
+[2025-11-16 15:50:37] Image size: 1120x928
+[2025-11-16 15:50:54] Application started
+[2025-11-16 15:50:54] Auto-selected newest image: Gemini_Generated_Image_tyjo3wtyjo3wtyjo.png
+[2025-11-16 15:50:55] Connected to existing AutoCAD instance
+[2025-11-16 15:50:55] Active document: 21110027.dwg
+[2025-11-16 15:50:55] Processing image: C:\Users\notre\Downloads\Gemini_Generated_Image_tyjo3wtyjo3wtyjo.png
+[2025-11-16 15:50:55] Processing image: C:\Users\notre\Downloads\Gemini_Generated_Image_tyjo3wtyjo3wtyjo.png
+[2025-11-16 15:50:55] Image size: 1120x928
+[2025-11-16 15:50:59] Application started
+[2025-11-16 15:50:59] Auto-selected newest image: Gemini_Generated_Image_tyjo3wtyjo3wtyjo.png
+[2025-11-16 15:50:59] Connected to existing AutoCAD instance
+[2025-11-16 15:50:59] Active document: 21110027.dwg
+[2025-11-16 15:50:59] Processing image: C:\Users\notre\Downloads\Gemini_Generated_Image_tyjo3wtyjo3wtyjo.png
+[2025-11-16 15:50:59] Processing image: C:\Users\notre\Downloads\Gemini_Generated_Image_tyjo3wtyjo3wtyjo.png
+[2025-11-16 15:50:59] Image size: 1120x928
+[2025-11-16 15:52:25] Skeleton extracted: 111656 pixels
+[2025-11-16 15:52:27] Traced 5012 raw paths
+[2025-11-16 15:52:27] Simplified: 96800 -> 23597 points (75.6% reduction)
+[2025-11-16 15:52:31] Chained 5012 polylines into 2619 continuous splines
+[2025-11-16 15:52:31] Chained: 5012 -> 2619 paths
+[2025-11-16 15:52:32] Final output: 2619 paths
+[2025-11-16 15:52:32] Drawing 2619 lines in AutoCAD using POLYLINE mode
+[2025-11-16 15:52:34] Polyline failed, drawing as individual segments: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 15:52:44] Drawing complete
+[2025-11-16 15:52:44] Leaving AutoCAD open per configuration
+[2025-11-16 15:52:44] Application exited
+[2025-11-16 17:24:30] Application started
+[2025-11-16 17:24:30] Auto-selected newest image: Gemini_Generated_Image_tyjo3wtyjo3wtyjo.png
+[2025-11-16 17:24:30] Connected to existing AutoCAD instance
+[2025-11-16 17:24:30] ERROR: Cannot access AutoCAD document: (-2147352567, 'Exception occurred.', (0, 'AutoCAD', 'Failed to get the Document object', 'E:\\Autodesk\\AutoCAD 2026\\HELP\\OLE_ERR.CHM', -2145320900, -2145320900), None)
+[2025-11-16 17:24:30] ERROR: Failed to connect to AutoCAD
+[2025-11-16 17:24:30] Application exited
+[2025-11-16 17:24:58] Application started
+[2025-11-16 17:24:59] Auto-selected newest image: Gemini_Generated_Image_tyjo3wtyjo3wtyjo.png
+[2025-11-16 17:24:59] Connected to existing AutoCAD instance
+[2025-11-16 17:24:59] Active document: Drawing1.dwg
+[2025-11-16 17:24:59] Processing image: C:\Users\notre\Downloads\Gemini_Generated_Image_tyjo3wtyjo3wtyjo.png
+[2025-11-16 17:24:59] Processing image: C:\Users\notre\Downloads\Gemini_Generated_Image_tyjo3wtyjo3wtyjo.png
+[2025-11-16 17:24:59] Image size: 1120x928
+[2025-11-16 17:26:26] Skeleton extracted: 111656 pixels
+[2025-11-16 17:26:27] Traced 5012 raw paths
+[2025-11-16 17:26:28] Simplified: 96800 -> 23597 points (75.6% reduction)
+[2025-11-16 17:26:32] Chained 5012 polylines into 2619 continuous splines
+[2025-11-16 17:26:32] Chained: 5012 -> 2619 paths
+[2025-11-16 17:26:33] Final output: 2619 paths
+[2025-11-16 17:26:33] Drawing 2619 lines in AutoCAD using POLYLINE mode
+[2025-11-16 17:26:34] Polyline failed, drawing as individual segments: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:35] Polyline failed, drawing as individual segments: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:35] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:35] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:35] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:35] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:35] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:35] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:35] Polyline failed, drawing as individual segments: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:35] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:35] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:35] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:37] Polyline failed, drawing as individual segments: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:37] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:37] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:37] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:37] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:37] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:37] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:37] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:38] Polyline failed, drawing as individual segments: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:38] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:38] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:38] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:38] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:38] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:38] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:38] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:38] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:38] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] Polyline failed, drawing as individual segments: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] Polyline failed, drawing as individual segments: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] Polyline failed, drawing as individual segments: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] Polyline failed, drawing as individual segments: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:39] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:42] Polyline failed, drawing as individual segments: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:42] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:43] Polyline failed, drawing as individual segments: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:43] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:43] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:43] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:43] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:43] Polyline failed, drawing as individual segments: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:43] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:43] ERROR drawing line: (-2147418111, 'Call was rejected by callee.', None, None)
+[2025-11-16 17:26:43] Drawing complete
+[2025-11-16 17:26:43] Leaving AutoCAD open per configuration
+[2025-11-16 17:26:43] Application exited
+[2025-11-25 11:33:55] Application started
+[2025-11-25 11:33:55] ERROR: No image files found in C:\Users\notre\Downloads
+[2025-11-25 11:33:55] No image found in Downloads. Exiting without changes.
+[2025-11-25 11:33:55] Application exited
